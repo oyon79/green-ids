@@ -12,6 +12,13 @@ Random Forest importance, average rank) keeps 12 features. Cascade: Stage 1 = De
 validation) with a threshold giving at least 99% attack recall on validation; Stage 2 = LightGBM trained on attack rows only.
 Isolation Forest was tested as an alternative Stage 1.
 
+## Data and splits
+- Raw 211,043 rows x 44 columns, minus 20,569 exact duplicates = 190,474 rows, minus 10 leakage columns = 32 features + `label` + `type`.
+- Splits (stratified on `type`, seed 42): train 114,284 / val 38,095 / test 38,095.
+- Ratio test sets (all 8,408 test normals kept, attacks undersampled): 50:50 = 16,817 rows (8,409 attacks); 90:10 = 9,344 (936); 99:1 = 8,492 (84).
+- `mitm`: 625 train / 208 val / 208 test; 59 / 7 / 1 attacks in the 50:50 / 90:10 / 99:1 test sets.
+- Open issue, kept on purpose and reported as a limitation: 97,006 rows share an identical feature vector with another row (after dropping IP and ports), and 20,086 of 38,095 test rows match a train row exactly.
+
 ## Main results (test sets)
 
 | Model | 50:50 J / F1 | 90:10 J / F1 | 99:1 J / F1 |
