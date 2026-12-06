@@ -1,0 +1,1190 @@
+[codecarbon INFO @ 16:31:19] offline tracker init
+[codecarbon WARNING @ 16:31:19] Multiple instances of codecarbon are allowed to run at the same time.
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.7726 J/1000=0.180 share2=0.1171875
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.7926 J/1000=0.213 share2=0.13570205479452055
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.7864 J/1000=0.217 share2=0.14126712328767124
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.6212 J/1000=0.409 share2=0.2659460616438356
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.7842 J/1000=0.146 share2=0.10017123287671233
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8254 J/1000=0.168 share2=0.10669948630136987
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8077 J/1000=0.197 share2=0.1271404109589041
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.7917 J/1000=0.217 share2=0.1385916095890411
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.6987 J/1000=0.350 share2=0.19863013698630136
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.7853 J/1000=0.148 share2=0.09803082191780822
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8269 J/1000=0.163 share2=0.10445205479452055
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8609 J/1000=0.168 share2=0.10862585616438356
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8097 J/1000=0.210 share2=0.1313142123287671
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.7456 J/1000=0.258 share2=0.1622431506849315
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.7938 J/1000=0.187 share2=0.12232448630136987
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8058 J/1000=0.205 share2=0.13195633561643835
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.4788 J/1000=1.182 share2=0.697345890410959
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8070 J/1000=0.168 share2=0.10520119863013698
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8623 J/1000=0.185 share2=0.109375
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8087 J/1000=0.221 share2=0.1307791095890411
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.6664 J/1000=0.367 share2=0.23533818493150685
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8574 J/1000=0.158 share2=0.10466609589041095
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8676 J/1000=0.162 share2=0.10669948630136987
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8538 J/1000=0.184 share2=0.1191138698630137
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.6675 J/1000=0.367 share2=0.2344820205479452
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.7944 J/1000=0.203 share2=0.12232448630136987
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8035 J/1000=0.215 share2=0.1344178082191781
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.6558 J/1000=0.390 share2=0.24539811643835616
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8084 J/1000=0.162 share2=0.1054152397260274
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8319 J/1000=0.178 share2=0.11076626712328767
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8112 J/1000=0.217 share2=0.13035102739726026
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.6490 J/1000=0.405 share2=0.24668236301369864
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8128 J/1000=0.161 share2=0.10220462328767123
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8474 J/1000=0.170 share2=0.1075556506849315
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.8526 J/1000=0.189 share2=0.11804366438356165
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+D:\green-ids\src\energy.py:21: FutureWarning: The save_to_* parameters are deprecated and will be removed in a future version. Use output_methods=[OutputMethod.CSV, ...] instead.
+  return OfflineEmissionsTracker(
+[done] grid_cascade 90_10 macroF1=0.7494 J/1000=0.264 share2=0.1658818493150685

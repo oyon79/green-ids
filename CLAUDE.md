@@ -58,3 +58,9 @@ results/            CSV outputs (experiments.csv, ...)
 figures/            plots
 tests/              small tests (e.g. energy function)
 ```
+
+## Project status (all phases run)
+Run order: `python -m src.data_prep`, `src.split`, `src.run_baselines`, `src.features`, `src.run_cascade`,
+`src.run_ablation`, `src.remeasure` (re-measures every model in one session and reruns the grid), `src.run_stage2_sweep` (extension: smaller Stage 2), `src.analyze`, `src.plots`.
+Results and written answers to RQ1-RQ3: `results/FINDINGS.md`. Figures (Times New Roman, PNG + PDF): `figures/`.
+Energy readings drift between sessions: only compare models measured in the same session (see `results/drift_check.csv`).

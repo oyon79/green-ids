@@ -1,0 +1,13 @@
+model,params,val_macro_f1
+decision_tree,{'max_depth': 5},0.7513065898247645
+decision_tree,{'max_depth': 10},0.9369455708321336
+decision_tree,{'max_depth': 20},0.9499900107070948
+decision_tree,{'max_depth': None},0.945475977539626
+random_forest,"{'n_estimators': 100, 'max_depth': None}",0.9516547752483616
+random_forest,"{'n_estimators': 300, 'max_depth': None}",0.9523394010455872
+mlp,"{'hidden_layer_sizes': (128, 64)}",0.7993646828215641
+mlp,"{'hidden_layer_sizes': (256, 128, 64)}",0.8766732137012191
+lightgbm,"{'n_estimators': 100, 'num_leaves': 31, 'learning_rate': 0.05, 'min_child_samples': 20}",0.9521751079340552
+lightgbm,"{'n_estimators': 100, 'num_leaves': 31, 'learning_rate': 0.05, 'min_child_samples': 100}",0.9553409870678358
+lightgbm,"{'n_estimators': 300, 'num_leaves': 31, 'learning_rate': 0.05, 'min_child_samples': 20}",0.9552564375496415
+lightgbm,"{'n_estimators': 300, 'num_leaves': 31, 'learning_rate': 0.05, 'min_child_samples': 100}",0.9533693659551643
